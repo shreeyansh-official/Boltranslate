@@ -1,0 +1,55 @@
+{
+  "text": {
+    "baseline": {
+      "matched": 462,
+      "expected": 480,
+      "extra": 0,
+      "exact_cases": 150,
+      "cases": 160,
+      "detail_recall": 0.9625
+    },
+    "detail_preserving": {
+      "matched": 480,
+      "expected": 480,
+      "extra": 0,
+      "exact_cases": 160,
+      "cases": 160,
+      "detail_recall": 1.0
+    },
+    "strategy_counts": {
+      "baseline": 150,
+      "protected": 10
+    }
+  },
+  "audio": {
+    "baseline": {
+      "matched": 38,
+      "expected": 144,
+      "extra": 21,
+      "exact_cases": 0,
+      "cases": 48,
+      "detail_recall": 0.2638888888888889
+    },
+    "detail_preserving": {
+      "matched": 38,
+      "expected": 144,
+      "extra": 20,
+      "exact_cases": 0,
+      "cases": 48,
+      "detail_recall": 0.2638888888888889
+    },
+    "strategy_counts": {
+      "baseline": 29,
+      "review": 18,
+      "protected": 1
+    },
+    "transcript": {
+      "matched": 20,
+      "expected": 144,
+      "extra": 0,
+      "exact_cases": 0,
+      "cases": 48,
+      "detail_recall": 0.1388888888888889
+    }
+  }
+}

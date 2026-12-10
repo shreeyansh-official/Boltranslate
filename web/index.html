@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f3ee">
+<title>BolTranslate</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="nav">
+  <a href="/" class="brand"><span class="mark" lang="mr">ब</span> BolTranslate</a>
+  <a href="/about.html">Project &amp; downloads</a>
+</header>
+<main>
+  <div class="intro">
+    <p class="direction">202 language and script options</p>
+    <h1>Translation for<br>many languages</h1>
+    <p>Translate text across 202 language and script options. Marathi audio transcription and Marathi-to-English repair detail checks are available.</p>
+  </div>
+  <div class="language-pickers"><label>From <select id="source-lang"></select></label><label>To <select id="target-lang"></select></label></div>
+  <div class="workspace">
+    <section class="panel source">
+      <h2><label for="source">Text input</label></h2>
+      <textarea id="source" maxlength="500" placeholder="Type or paste text here."></textarea>
+      <div class="tools">
+        <button class="secondary" id="record">Record Marathi audio</button>
+        <label class="secondary upload" for="audio">Upload Marathi audio</label>
+        <input id="audio" type="file" accept="audio/*,.webm,.m4a,.mp4,.ogg,.wav,.mp3">
+        <span id="count">0 / 500</span>
+      </div>
+      <div class="actions">
+        <button id="translate" class="primary">Translate <span aria-hidden="true">→</span></button>
+        <button id="example" class="text-button">Try an example</button>
+      </div>
+    </section>
+    <section class="panel result" aria-labelledby="output-title">
+      <div class="heading"><h2 id="output-title">Translation</h2><button id="copy" class="secondary" disabled>Copy</button></div>
+      <p id="output" class="placeholder" aria-live="polite">Your translation appears here.</p>
+      <details id="baseline" hidden>
+        <summary>Compare with the baseline</summary>
+        <p id="baseline-text"></p>
+      </details>
+    </section>
+  </div>
+  <p id="status" role="status" aria-live="polite"></p>
+  <section class="panel checks" aria-labelledby="check-title">
+    <div class="heading"><h2 id="check-title">Detail check</h2><span id="check-summary"></span></div>
+    <p id="check-message">Translate repair text to compare recognized details across languages.</p>
+    <ul id="check-list"></ul>
+  </section>
+</main>
+</body>
+</html>

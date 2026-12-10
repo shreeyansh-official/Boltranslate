@@ -20,7 +20,7 @@ On Linux, use `python3.12 -m venv .venv` and replace `.\.venv\Scripts\python.exe
 ## Try the two workflows
 
 1. Click **Try an example**, then **Translate**. Review the matches under **Detail check**.
-2. Upload `data/audio/synthetic-01-clean.wav` or say "????? ??????? ????? ????? ??????." Review the transcript, edit it if needed, and translate. Audio clips can be up to 60 seconds and 8 MB. Text input can contain up to 500 characters.
+2. Upload `data/audio/synthetic-01-clean.wav` or say “बॅटरी बदलायला दोनशे रुपये लागतील.” Review the transcript, edit it if needed, and translate. Audio clips can be up to 60 seconds and 8 MB. Text input can contain up to 500 characters.
 
 ## Reproduce the evaluation
 
@@ -53,4 +53,3 @@ Use your virtual environment's Python for this and the following commands. To re
 - Speech fixtures were synthesized with [Marathi MMS-TTS](https://huggingface.co/facebook/mms-tts-mar) under CC BY-NC 4.0. The archive contains original generated fixtures, benchmark scripts and application code. Model weights and third-party packages are installed separately.
 
 Model inference runs on the app server. On a localhost install that means your own computer. Hosted previews send recordings to their hosting machine. The app removes its temporary audio file after each request.
-
